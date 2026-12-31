@@ -16,3 +16,6 @@ print(prix_course(30, 4))
 
 print(prix_course(5,24))
 
+
+
+
